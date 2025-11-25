@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ibrahima CISSE — Consultant & Formateur Informatique</title>
+  <meta name="description" content="Portfolio professionnel d'Ibrahima CISSE — consultant et formateur informatique. Services, réalisations, témoignages et contact." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230066cc'/%3E%3Ctext x='50' y='57' font-size='40' text-anchor='middle' fill='white' font-family='Arial'%3EIC%3C/text%3E%3C/svg%3E">
+  <style>
+    :root{
+      --primary:#0066cc;
+      --muted:#6b7280;
+      --bg:#f7fbff;
+      --card:#ffffff;
+      --radius:12px;
+      --glass: rgba(255,255,255,0.6);
+      --shadow: 0 8px 24px rgba(2,6,23,0.08);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.5}
+    .container{max-width:1100px;margin:32px auto;padding:24px}
+
+    header{display:flex;gap:18px;align-items:center}
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{width:72px;height:72px;border-radius:14px;flex-shrink:0;background:linear-gradient(135deg,var(--primary),#004a9f);display:grid;place-items:center;color:white;font-weight:700}
+    h1{font-size:24px;margin:0}
+    p.lead{color:var(--muted);margin:4px 0 0}
+
+    nav{margin-left:auto}
+    .nav-links{display:flex;gap:12px}
+    .nav-links a{color:var(--primary);text-decoration:none;font-weight:600}
+
+    main{margin-top:22px;display:grid;grid-template-columns:1fr 340px;gap:24px}
+
+    /* Hero / Intro */
+    .hero{background:linear-gradient(180deg,rgba(255,255,255,0.6),transparent);padding:22px;border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+    .hero h2{margin:0;font-size:20px}
+    .buttons{display:flex;gap:10px;margin-top:6px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid transparent}
+    .btn-primary{background:var(--primary);color:#fff}
+    .btn-outline{background:transparent;color:var(--primary);border-color:var(--primary)}
+
+    /* Services */
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:10px}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:var(--shadow)}
+    .card h3{margin:0 0 8px;font-size:16px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* Sidebar */
+    aside{position:relative}
+    .profile-card{background:linear-gradient(180deg,#fff,#f6fbff);padding:18px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .profile-card h3{margin:8px 0}
+    .skill{display:flex;justify-content:space-between;margin-top:8px}
+    .progress{height:10px;background:#e6eef9;border-radius:999px;margin-top:6px}
+    .progress > i{display:block;height:100%;border-radius:999px;background:var(--primary)}
+
+    /* Projects */
+    .projects{display:grid;gap:12px;margin-top:12px}
+    .project{display:flex;gap:12px;align-items:center}
+    .project img{width:72px;height:54px;object-fit:cover;border-radius:8px}
+    .project h4{margin:0;font-size:15px}
+
+    /* Testimonials */
+    .testimonial{background:linear-gradient(180deg,white, #fbfcff);padding:12px;border-radius:10px}
+
+    /* Contact form */
+    form{display:grid;gap:10px}
+    label{font-weight:600;font-size:14px}
+    input, textarea{padding:10px;border-radius:8px;border:1px solid #d1d5db;font-size:14px}
+    textarea{min-height:120px;resize:vertical}
+    .error{color:#b91c1c;font-size:13px}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      main{grid-template-columns:1fr;}
+      aside{order:2}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">IC</div>
+        <div>
+          <h1>Ibrahima CISSE</h1>
+          <p class="lead">Consultant & Formateur en informatique — Sécurité, Réseaux, Bureautique</p>
+        </div>
+      </div>
+      <nav>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#projects">Projets</a>
+          <a href="#testimonials">Témoignages</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="hero" role="region" aria-labelledby="intro-title">
+          <h2 id="intro-title">J'aide les entreprises et les étudiants à maîtriser l'informatique et la sécurité.</h2>
+          <p class="muted">Je conçois et anime des formations sur mesure (en présentiel ou à distance), j'accompagne les PME en sécurité réseau et je réalise des audits et des livrables professionnels.</p>
+          <div class="buttons">
+            <a class="btn btn-primary" href="#contact">Demander un devis</a>
+            <a class="btn btn-outline" href="#projects">Voir mes réalisations</a>
+            <a class="btn" href="/cv-ibrahima-cisse.pdf" download>📄 Télécharger CV</a>
+          </div>
+
+          <div id="services" style="margin-top:14px">
+            <h3>Services clés</h3>
+            <div class="grid">
+              <div class="card">
+                <h3>Formations sur mesure</h3>
+                <p class="muted">Excel, Word, PowerPoint, Réseaux, Sécurité, Administration système.</p>
+              </div>
+              <div class="card">
+                <h3>Accompagnement IT</h3>
+                <p class="muted">Mise en place d'infrastructures, audits et recommandations.</p>
+              </div>
+              <div class="card">
+                <h3>Audit & SOC léger</h3>
+                <p class="muted">Détection d'incidents, configuration Wazuh/Suricata, procédures.</p>
+              </div>
+              <div class="card">
+                <h3>Création de livrables</h3>
+                <p class="muted">Manuels, supports de formation, guides et procédures.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section id="projects" style="margin-top:18px">
+          <h3>Projets sélectionnés</h3>
+          <div class="projects">
+            <article class="project card" aria-labelledby="p1">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='240'%3E%3Crect width='100%25' height='100%25' fill='%23e6f0ff'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='20' fill='%230055aa'%3EMini-SOC (Wazuh + Suricata)%3C/text%3E%3C/svg%3E" alt="Mini-SOC project">
+              <div>
+                <h4 id="p1">Déploiement d'un Mini-SOC</h4>
+                <p class="muted">Installation de Wazuh et Suricata, dashboard et playbooks d'incident.</p>
+              </div>
+            </article>
+
+            <article class="project card" aria-labelledby="p2">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='240'%3E%3Crect width='100%25' height='100%25' fill='%23fff2e6'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='20' fill='%23cc6600'%3EFormations Excel avancées%3C/text%3E%3C/svg%3E" alt="Formations Excel">
+              <div>
+                <h4 id="p2">Programme de formation Excel</h4>
+                <p class="muted">Syllabus, exercices pratiques (factures, reporting, tableaux croisés dynamiques).</p>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section id="testimonials" style="margin-top:16px">
+          <h3>Témoignages</h3>
+          <div class="card testimonial">
+            <strong>Amadou Traoré — Directeur RH</strong>
+            <p class="muted">"Formation claire et applicable — l'équipe a rapidement adopté les bonnes pratiques recommandées."</p>
+          </div>
+        </section>
+
+      </section>
+
+      <aside>
+        <div class="profile-card">
+          <h3>À propos</h3>
+          <p class="muted">Je suis consultant & formateur avec plus de 8 ans d'expérience : réseaux, sécurité, bureautique et formation professionnelle.</p>
+
+          <h4 style="margin-top:12px">Compétences</h4>
+          <div class="skill">
+            <span>Réseaux & Sécurité</span><span>90%</span>
+          </div>
+          <div class="progress" aria-hidden="true"><i style="width:90%"></i></div>
+
+          <div class="skill">
+            <span>Bureautique (Excel)</span><span>95%</span>
+          </div>
+          <div class="progress" aria-hidden="true"><i style="width:95%"></i></div>
+
+          <div class="skill">
+            <span>Formation & Pédagogie</span><span>92%</span>
+          </div>
+          <div class="progress" aria-hidden="true"><i style="width:92%"></i></div>
+
+          <h4 style="margin-top:12px">Contact rapide</h4>
+          <p class="muted">Email: <a href="mailto:ibrahima.cisse@example.com">ibrahima.cisse@example.com</a></p>
+          <p class="muted">Téléphone: <a href="tel:+22370000000">+223 70 00 00 00</a></p>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div class="card">
+          <h3 id="contact">Contactez-moi</h3>
+          <form id="contactForm" novalidate>
+            <label for="name">Nom</label>
+            <input id="name" name="name" type="text" required placeholder="Votre nom">
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="votre@email.com">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required placeholder="Parlez-moi de votre projet..."></textarea>
+
+            <div id="formError" class="error" role="alert" aria-live="polite" style="display:none"></div>
+
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+          </form>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Ibrahima CISSE — Consultant & Formateur. Tous droits réservés.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Small JS for contact validation + smooth scroll
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth',block:'start'}); }
+      });
+    });
+
+    // Contact form basic validation + fake send
+    const form = document.getElementById('contactForm');
+    const errBox = document.getElementById('formError');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      errBox.style.display='none'; errBox.textContent='';
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+      if(!name || !email || !message){ errBox.style.display='block'; errBox.textContent='Veuillez remplir tous les champs.'; return; }
+      if(!/^\S+@\S+\.\S+$/.test(email)){ errBox.style.display='block'; errBox.textContent='Adresse email invalide.'; return; }
+
+      // Simulate sending (replace with real API call or mailto behaviour)
+      const payload = {name, email, message};
+      console.log('Envoi du message', payload);
+      alert('Merci — votre message a été envoyé. Je vous répondrai sous 48h.');
+      form.reset();
+    });
+
+    // Accessibility: focus outlines only for keyboard users
+    (function(){
+      function handleFirstTab(e){ if(e.key==='Tab'){ document.body.classList.add('user-is-tabbing'); window.removeEventListener('keydown', handleFirstTab); }}
+      window.addEventListener('keydown', handleFirstTab);
+    })();
+  </script>
+</body>
+</html>
